@@ -1,0 +1,12 @@
+{
+    "message": "Product added successfully",
+    "product": {
+        "_id": "some-id",
+        "name": "Laptop",
+        "description": "Student Laptop",
+        "price": 80000,
+        "category": "Electronics",
+        "image": "https://via.placeholder.com/300",
+        "stock": 10
+    }
+}
